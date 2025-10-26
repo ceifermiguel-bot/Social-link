@@ -1,0 +1,200 @@
+<!doctype html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perfil - Fernanda </title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #f3eefe;
+      --card-bg: #efe6ff;
+      --purple: #6e3df0;
+      --purple-strong: #5a2bdb;
+      --muted: #7e7282;
+      --white: #ffffff;
+      --radius: 14px;
+      --gap: 18px;
+    }*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: var(--bg);
+  color: #271f2f;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:36px 20px;
+}
+
+.container{
+  width:520px;
+  max-width:100%;
+  background:transparent;
+}
+
+.profile{
+  text-align:center;
+  margin-bottom:26px;
+}
+
+.avatar{
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  display:inline-block;
+  padding:6px;
+  background: linear-gradient(180deg,var(--purple) 0%, var(--purple-strong) 100%);
+  box-shadow: 0 6px 20px rgba(99,63,255,0.12);
+}
+
+.avatar img{
+  width:100%;
+  height:100%;
+  display:block;
+  border-radius:50%;
+  object-fit:cover;
+  background:#ddd;
+  border:6px solid rgba(255,255,255,0.25);
+}
+
+h1{
+  margin:14px 0 6px;
+  font-size:20px;
+  font-weight:700;
+  color:#241a28;
+}
+
+.subtitle{
+  color:var(--purple);
+  font-weight:600;
+  font-size:13px;
+  margin-bottom:16px;
+}
+
+.desc{
+  color:var(--muted);
+  line-height:1.45;
+  padding:0 10px;
+  font-size:14px;
+  margin-bottom:26px;
+}
+
+.list{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:6px 0 40px;
+}
+
+.item{
+  background: linear-gradient(180deg,var(--purple) 0%, var(--purple-strong) 100%);
+  border-radius:20px;
+  padding:16px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  box-shadow: 0 6px 18px rgba(95,57,255,0.12);
+}
+
+.left{
+  display:flex;
+  gap:14px;
+  align-items:center;
+  color:var(--white);
+}
+
+.icon-wrap{
+  width:36px;
+  height:36px;
+  border-radius:10px;
+  background:rgba(255,255,255,0.12);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  backdrop-filter: blur(2px);
+}
+
+.label{
+  font-weight:600;
+  font-size:16px;
+  color:var(--white);
+}
+
+.arrow{
+  color:var(--white);
+  font-weight:700;
+  opacity:0.9;
+  font-size:18px;
+}
+
+
+@media (max-width:420px){
+  .avatar{width:96px;height:96px}
+  h1{font-size:18px}
+  .label{font-size:15px}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="profile">
+      <div class="avatar">
+        
+      <img src="eu.jpg" alt="Fernanda" />
+      </div>
+      <h1>☆Fernanda☆</h1>
+      <div class="subtitle"> Estudante de programação</div>
+      <p class="desc">☆Sou uma estudante de Informática apaixonada por arte, música e desenho. Adoro criar, explorar ideias novas e expressar o que sinto por meio delas☆.
+</p>
+    </section><nav class="list">
+  <button class="item" type="button" aria-label="Facebook">
+    <div class="left">
+      <span class="icon-wrap" aria-hidden="true">
+        
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15.12 8.5H13.5V7.25c0-.44.29-.88.96-.88h.64V4.08s-.58-.1-1.65-.1c-1.75 0-2.84 1.06-2.84 2.95V8.5H9.5V11h1.11v6h2.01v-6h1.6l.6-2.5z" fill="white"/>
+        </svg>
+      </span>
+      <span class="label">Facebook</span>
+    </div>
+    <span class="arrow">→</span>
+  </button>
+
+  <button class="item" type="button" aria-label="Whatsapp">
+    <div class="left">
+      <span class="WhatsApp" aria-hidden="true">
+        
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M12.0007 0C5.37373 0 0.000732422 5.373 0.000732422 12C0.000732422 14.07 0.536732 16.03 1.50373 17.72L0.000732422 24L6.47473 22.36C8.01973 23.36 9.93273 24 12.0007 24C18.6277 24 24.0007 18.627 24.0007 12C24.0007 5.373 18.6277 0 12.0007 0ZM17.4727 14.382C17.1757 14.531 15.7147 15.249 15.4427 15.349C15.1697 15.448 14.9717 15.497 14.7727 15.199C14.5757 14.902 14.0057 14.233 13.8327 14.035C13.6597 13.836 13.4857 13.812 13.1887 13.96C12.8917 14.11 11.9337 14.423 10.7987 13.411C9.91573 12.623 9.31873 11.65 8.94073 11.02C8.56273 10.39 8.89873 10.045 9.17673 9.73C9.39173 9.483 9.65773 9.143 9.82373 8.933C9.99173 8.723 10.0377 8.553 9.90173 8.293C9.76573 8.033 9.30973 7.616 9.08773 7.396C8.86673 7.177 8.61773 7.145 8.35373 7.138C8.08973 7.131 7.79473 7.146 7.54073 7.146C7.28573 7.146 6.87273 7.239 6.52573 7.608C6.17673 7.976 5.21873 8.865 5.21873 10.641C5.21873 12.418 6.55673 14.154 6.73873 14.395C6.92173 14.637 9.38873 18.41 13.2127 19.911C17.0367 21.412 17.8847 21.112 18.6977 21.037C19.5117 20.962 21.3247 20.045 21.6877 19.077C22.0527 18.109 22.0527 17.282 21.9447 17.113C21.8367 16.943 21.5547 16.841 21.3007 16.71Z" fill="white"/>
+</svg>
+      </span>
+      <span class="label">WhatsApp</span>
+    </div>
+    <span class="arrow">→</span>
+  </button>
+
+  <button class="item" type="button" aria-label="Gmail">
+    <div class="left">
+      <span class="icon-wrap" aria-hidden="true">
+  
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4.5L12 13 4 8.5V6l8 5 8-5v2.5z" fill="white"/>
+        </svg>
+      </span>
+      <span class="label">Gmail</span>
+    </div>
+    <span class="arrow">→</span>
+  </button>
+</nav>
+
+  </div>
+</body>
+</html>
+
+
